@@ -1,0 +1,35 @@
+PASS  Whole class is saved in one step
+PASS  Marking again changes the status, no second row
+PASS  Student of another campus: NC-SE5A-01 is not in this class
+PASS  7 days ago can be edited
+PASS  8 days ago cannot be edited: Attendance older than 7 days cannot be changed
+PASS  Future present is refused: Only leave can be marked for a future date
+PASS  Future leave is saved and not counted yet
+PASS  Future leave can be cancelled
+PASS  Colors: 74.9 red, 75 yellow, 84.9 yellow, 85 green
+PASS  Fragmentation: no student at two campuses, none is missing
+PASS  Fragmentation: wrong campus: CHECK constraint failed: campus = 'MC'
+PASS  Replication: courses are the same at all six sites
+PASS  Distributed query: one list from five campuses and HQ
+PASS  Transaction: sync fails in the middle, nothing is saved
+PASS  Synchronization: HQ has the new status
+PASS  Wrong password: Wrong username or password
+PASS  Teacher opens another teacher's class: This is not your class
+PASS  Pages need a login: You are not allowed to open this page
+PASS  Teacher cannot open the report: You are not allowed to open this page
+PASS  Teacher cannot open the campuses: You are not allowed to open this page
+PASS  Student cannot open Classes: You are not allowed to open this page
+PASS  Student cannot open Report: You are not allowed to open this page
+PASS  Student cannot open Campuses: You are not allowed to open this page
+PASS  Teacher saves own class
+PASS  Student cannot open a class: This is not your class
+PASS  Student cannot change attendance: This is not your class
+PASS  Student sees own courses, dates and the newest attendance
+PASS  Recovery: New Campus is offline, the others still sync
+PASS  Recovery: marking at the offline campus: New Campus is offline
+PASS  Recovery: a student of the offline campus sees the HQ copy
+PASS  Recovery: the report still shows New Campus
+PASS  Recovery: the waiting row is copied after it returns
+PASS  Recovery: deleted attendance is back after restore
+PASS  Report: percent = (present + late) / classes
+ALL TESTS PASSED
